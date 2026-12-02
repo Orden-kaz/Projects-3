@@ -57,7 +57,7 @@ Open the main **rocky_road_code.ipynb** notebook to begin the processing pipelin
 * Imputes missing secondary specifications using median values.
 
 ### Stage 3: Feature Engineering
-Continued within **`all.ipynb`**:
+Continued within **rocky_road_code.ipynb**:
 * Standardizes column names by mapping Russian specification titles to unified English keys (`cpu_freq`, `ram`, `storage_ssd`).
 * Applies **One-Hot Encoding** and **Label Encoding** for categorical features (Brands, Processors, OS).
 * Normalizes continuous variables using **StandardScaler** to prepare the data for machine learning algorithms.
@@ -68,7 +68,7 @@ Continued within **`all.ipynb`**:
 * Conducts **A/B Hypothesis Testing** (e.g., two-sample t-tests) to prove statistically significant pricing differences between competitor brands.
 
 ### Stage 5: Predictive Modeling
-Training Machine Learning models in **`all.ipynb`** to estimate hardware pricing based on extracted features:
+Training Machine Learning models in **rocky_road_code.ipynb** to estimate hardware pricing based on extracted features:
 * Splits the dataset into Train/Test subsets.
 * Trains a baseline **Random Forest Regressor**.
 * Implements an advanced **XGBoost Regressor** with hyperparameter tuning (`n_estimators=200`, `learning_rate=0.1`, `max_depth=6`).
