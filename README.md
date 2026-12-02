@@ -1,5 +1,7 @@
 # Projects 3
 Group projects:Aisana,Tomiris,Nazerke,Bekturgan,Orden
+**My role:**
+ Feature Engineering & Data Transformation
 **Question:**
  How can raw electronics catalog attributes on Ozon be transformed and engineered into clean features to analyze pricing and product characteristics?
 
@@ -7,7 +9,7 @@ Group projects:Aisana,Tomiris,Nazerke,Bekturgan,Orden
 
 This project represents the full data lifecycle for the **Ozon** marketplace: from bypassing advanced anti-bot systems and data scraping to deep cleaning, feature engineering, and building predictive models.
 
-## 🛠 2. Tech Stack
+## 1. Tech Stack
 * **Data Sourcing:** Python, Selenium, `undetected-chromedriver`, `requests`.
 * **Data Processing:** Pandas, NumPy.
 * **Feature Engineering & Modeling:** Scikit-learn, XGBoost, Random Forest.
@@ -15,7 +17,7 @@ This project represents the full data lifecycle for the **Ozon** marketplace: fr
 
 ---
 
-## 🚀 Quick Start
+## Quick Start
 
 ### 1. Install Dependencies
 Ensure you have Python 3.9+ installed and run the following command:
@@ -39,7 +41,7 @@ We use the `undetected-chromedriver` library because standard Selenium leaves sp
 
 ---
 
-## 🔄 Data Lifecycle (Workflow)
+## Data Lifecycle (Workflow)
 
 ### Stage 1: Data Scraping (Parsing)
 The scraping process is split into two specialized scripts located in `src/parser/` for maximum speed and stealth:
@@ -74,7 +76,7 @@ Training Machine Learning models in **`all.ipynb`** to estimate hardware pricing
 
 ---
 
-## 📂 Data Storage
+## Data Storage
 
 All datasets are stored in the `data/` directory and are strictly versioned according to their pipeline stage:
 
