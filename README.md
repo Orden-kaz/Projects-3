@@ -78,6 +78,9 @@ All datasets are stored in the `data/` directory and are strictly versioned acco
 * `data/raw/url/` — Raw text/CSV files containing the initial scraped product links.
 * `data/raw/categories/` — Unprocessed JSON dumps directly from Ozon's internal API containing dirty product specifications.
 * `data/processing/` — Intermediate and final sanitized datasets. This folder contains the cleaned CSVs with engineered features, ready to be fed into the XGBoost and Random Forest models.
+## What I Learned
+- Designing domain-specific features (like price per GB of RAM, performance index, and value score) turns raw product specs into clearer analytical signals.
+- Choosing the right encoding and scaling method based on variable cardinality and skewness prevents high-dimensional noise and keeps preprocessing reliable for downstream models.
 ## Graph
 
 ### Price vs Features
