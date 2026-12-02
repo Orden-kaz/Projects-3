@@ -1,5 +1,6 @@
 # Projects 3
 Group projects:Aisana,Tomiris,Nazerke,Bekturgan,Orden
+
 **My role:** Feature Engineering & Data Transformation
 
 **Question:** How can raw electronics catalog attributes on Ozon be transformed and engineered into clean features to analyze pricing and product characteristics?
