@@ -75,14 +75,6 @@ Training Machine Learning models in **rocky_road_code.ipynb** to estimate hardwa
 * Evaluates model performance using standard metrics (MAE, RMSE, R² Score) to compare algorithm efficiency.
 
 ---
-
-## Data Storage
-
-All datasets are stored in the `data/` directory and are strictly versioned according to their pipeline stage:
-
-* `data/raw/url/` — Raw text/CSV files containing the initial scraped product links.
-* `data/raw/categories/` — Unprocessed JSON dumps directly from Ozon's internal API containing dirty product specifications.
-* `data/processing/` — Intermediate and final sanitized datasets. This folder contains the cleaned CSVs with engineered features, ready to be fed into the XGBoost and Random Forest models.
 ## What I Learned
 - Designing domain-specific features (like price per GB of RAM, performance index, and value score) turns raw product specs into clearer analytical signals.
 - Choosing the right encoding and scaling method based on variable cardinality and skewness prevents high-dimensional noise and keeps preprocessing reliable for downstream models.
