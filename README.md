@@ -50,7 +50,7 @@ The scraping process is split into two specialized scripts located in `src/parse
    * *Note:* We do not parse heavy HTML blocks. Instead, the script uses `requests` to intercept Ozon's **internal JSON API** (`entrypoint-api.bx`), extracting deep, structured hardware specifications (`webCharacteristics`).
 
 ### Stage 2: Data Cleaning
-Open the main **`all.ipynb`** notebook to begin the processing pipeline:
+Open the main **`rocky_road_code.ipynb`** notebook to begin the processing pipeline:
 * Extracts and flattens nested JSON data from the raw API responses.
 * Drops rows with critical missing target variables (e.g., missing Price).
 * Cleans text formatting (e.g., stripping "ГБ" or "Гц" from numeric strings and converting them to float/int types).
