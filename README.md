@@ -78,3 +78,11 @@ All datasets are stored in the `data/` directory and are strictly versioned acco
 * `data/raw/url/` — Raw text/CSV files containing the initial scraped product links.
 * `data/raw/categories/` — Unprocessed JSON dumps directly from Ozon's internal API containing dirty product specifications.
 * `data/processing/` — Intermediate and final sanitized datasets. This folder contains the cleaned CSVs with engineered features, ready to be fed into the XGBoost and Random Forest models.
+## Graph
+
+### Pages vs. Publication Year Scatter Plot
+![Pages vs Publication Year Scatter Plot](pages_vs_year_scatter.png)
+
+### Page Count Distribution Histogram
+![Page Count Histogram](page_count_histogram.png)
+
