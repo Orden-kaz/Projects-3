@@ -80,9 +80,6 @@ All datasets are stored in the `data/` directory and are strictly versioned acco
 * `data/processing/` — Intermediate and final sanitized datasets. This folder contains the cleaned CSVs with engineered features, ready to be fed into the XGBoost and Random Forest models.
 ## Graph
 
-### Pages vs. Publication Year Scatter Plot
-![Pages vs Publication Year Scatter Plot](pages_vs_year_scatter.png)
-
-### Page Count Distribution Histogram
-![Page Count Histogram](page_count_histogram.png)
+### Price vs Features
+![Price vs Features](price_vs_features.png)
 
