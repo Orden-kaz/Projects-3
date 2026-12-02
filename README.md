@@ -1,3 +1,5 @@
+# Projects 3
+Group projects:Aisana,Tomiris,Nazerke,Bekturgan,Orden
 # Ozon Data Intelligence Pipeline: From Scraping to Predictive Modeling
 
 This project represents the full data lifecycle for the **Ozon** marketplace: from bypassing advanced anti-bot systems and data scraping to deep cleaning, feature engineering, and building predictive models.
